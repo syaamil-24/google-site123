@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Universitas Muhammad Syaamil Arief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:wght@500;600&display=swap">
+<style>
+:root{
+  --bg:#F6F9FE;--surface:#FFFFFF;--ink:#0B1E3F;--muted:#51627F;--rule:#D7E1F0;
+  --navy:#0B2A5B;--on-navy:#FFFFFF;--blue:#1E4FA3;--sky:#E6EEFB;--btn:#1E4FA3;--on-btn:#FFFFFF;
+  --head:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#07142B;--surface:#0E2145;--ink:#E8EFFB;--muted:#9DB0CF;--rule:#1F3866;--navy:#0A2150;--blue:#8DB4F5;--sky:#12294F;--btn:#3E74D6;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#07142B;--surface:#0E2145;--ink:#E8EFFB;--muted:#9DB0CF;--rule:#1F3866;--navy:#0A2150;--blue:#8DB4F5;--sky:#12294F;--btn:#3E74D6;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+
+/* Hero */
+.hero{position:relative;background:var(--navy);color:var(--on-navy);overflow:hidden}
+.hero{min-height:560px}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%}
+@media (max-width:640px){.hero .scene{opacity:.45}}
+.hero .wrap{position:relative;padding-top:22px;padding-bottom:84px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-bottom:88px}
+.brand{display:flex;align-items:center;gap:10px;font:600 19px/1 var(--head);text-decoration:none;margin-right:auto}
+.mono{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1.5px solid #fff;font:600 17px/1 var(--head)}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;font-weight:500}
+.bar nav a{text-decoration:none;opacity:.88}
+.bar nav a:hover{opacity:1;text-decoration:underline}
+h1{font:600 clamp(40px,8vw,76px)/1.04 var(--head);margin:0 0 20px;max-width:13ch}
+.hero p{max-width:40ch;font-size:19px;margin:0 0 30px;opacity:.92}
+.btn{display:inline-block;background:var(--btn);color:var(--on-btn);font-weight:600;padding:13px 26px;border-radius:8px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.hero .btn{background:#fff;color:#0B2A5B;margin-right:10px}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid rgba(255,255,255,.7)}
+.hero .btn.ghost{background:transparent;color:#fff}
+
+/* Sections */
+section{padding:68px 0 0}
+h2{font:600 clamp(30px,5vw,42px)/1.1 var(--head);margin:0 0 18px;color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:var(--ink)}}
+:root[data-theme="dark"] h2{color:var(--ink)}
+h3{font:600 24px/1.2 var(--head);margin:0 0 8px}
+.lead{max-width:64ch;color:var(--muted);margin:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;margin-top:30px}
+.two ul{margin:0;padding-left:20px}
+.two li{margin:6px 0}
+.facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin:34px 0 0;padding:20px 0 0;border-top:1px solid var(--rule)}
+.facts dt{color:var(--muted);font-size:14px}
+.facts dd{margin:0;font:600 24px/1.2 var(--head)}
+
+/* Fakultas */
+details{border-top:1px solid var(--rule)}
+details:last-of-type{border-bottom:1px solid var(--rule)}
+summary{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;cursor:pointer;list-style:none;font:600 24px/1.25 var(--head)}
+summary::-webkit-details-marker{display:none}
+summary small{font:400 15px/1 var(--body);color:var(--muted);white-space:nowrap}
+summary::after{content:"+";font:400 26px/1 var(--body);color:var(--blue);margin-left:auto;padding-left:12px}
+details[open] summary::after{content:"−"}
+details>div{padding:0 0 22px;color:var(--muted)}
+details ul{margin:8px 0 0;padding-left:20px;columns:2 220px}
+details li{margin:3px 0;color:var(--ink)}
+
+/* Dosen */
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 24px;list-style:none;margin:30px 0 0;padding:0}
+.people li{display:flex;gap:14px;align-items:flex-start}
+.av{flex:0 0 52px;height:52px;border-radius:50%;background:var(--sky);color:var(--blue);display:grid;place-items:center;font:600 19px/1 var(--head)}
+.people b{display:block;font-weight:600;line-height:1.3}
+.people span{display:block;color:var(--muted);font-size:14.5px;line-height:1.4}
+
+.logo{width:44px;height:44px;flex:none}
+.people .av{flex:0 0 64px;width:64px;height:64px;border-radius:50%;background:var(--sky);display:block;overflow:hidden}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-top:30px}
+.gal figure{margin:0}
+.gal svg{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--rule)}
+.gal figcaption{margin-top:10px;font-weight:600}
+.gal figcaption span{display:block;font-weight:400;font-size:14.5px;color:var(--muted)}
+/* PMB */
+.steps{counter-reset:s;list-style:none;margin:26px 0 0;padding:0;border-left:2px solid var(--rule)}
+.steps li{counter-increment:s;position:relative;padding:0 0 18px 28px}
+.steps li::before{content:counter(s);position:absolute;left:-14px;top:0;width:26px;height:26px;border-radius:50%;background:var(--btn);color:var(--on-btn);font:600 14px/26px var(--body);text-align:center}
+.steps b{font-weight:600}
+
+/* List rows */
+.rows{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--rule)}
+.rows li{display:flex;flex-wrap:wrap;gap:2px 22px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.rows b{flex:0 0 200px;font-weight:600}
+.rows span{flex:1 1 260px;color:var(--muted)}
+
+.contact{background:var(--navy);color:#fff;border-radius:14px;padding:34px 28px;margin-top:6px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.contact h3{color:#fff}
+.contact p{margin:0;opacity:.9}
+footer{margin-top:60px;padding:24px 0 40px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<svg width='0' height='0' style='position:absolute' aria-hidden='true' focusable='false'><defs><linearGradient id='sky2' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7FA8EC'/><stop offset='1' stop-color='#E3EDFB'/></linearGradient><pattern id='bk' width='36' height='30' patternUnits='userSpaceOnUse'><rect width='36' height='30' fill='#2D5DB0'/><rect x='2' y='4' width='7' height='26' fill='#F2F6FD'/><rect x='10' y='9' width='6' height='21' fill='#8DB4F5'/><rect x='17' y='2' width='8' height='28' fill='#0B2A5B'/><rect x='26' y='7' width='7' height='23' fill='#DCE8FA'/></pattern>
+<symbol id='logo' viewBox='0 0 48 48'><circle cx='24' cy='24' r='23' fill='#fff'/><circle cx='24' cy='24' r='19.5' fill='none' stroke='#0B2A5B' stroke-width='1'/><path d='M15 27a9 9 0 0 1 18 0z' fill='#0B2A5B'/><rect x='23.3' y='12' width='1.4' height='6' fill='#0B2A5B'/><path d='M13 32c4-2 8-2 11 1 3-3 7-3 11-1v5c-4-2-8-2-11 1-3-3-7-3-11-1z' fill='#1E4FA3'/></symbol>
+<symbol id='uni' viewBox='0 0 340 150'><rect y='50' width='70' height='100' fill='#C9DAF5'/><rect x='270' y='50' width='70' height='100' fill='#C9DAF5'/><rect x='70' y='50' width='200' height='100' fill='#9DB9E6'/><path d='M58 52L170 6l112 46z' fill='#F2F6FD'/><path d='M86 48L170 17l84 31z' fill='#DCE8FA'/><circle cx='170' cy='36' r='7' fill='#fff' stroke='#7F9FD3' stroke-width='2'/><rect x='62' y='50' width='216' height='8' fill='#fff'/><g fill='#fff'><rect x='80' y='58' width='12' height='84'/><rect x='112' y='58' width='12' height='84'/><rect x='144' y='58' width='12' height='84'/><rect x='184' y='58' width='12' height='84'/><rect x='216' y='58' width='12' height='84'/><rect x='248' y='58' width='12' height='84'/></g><rect x='160' y='104' width='20' height='38' fill='#1F4A94'/><rect x='52' y='142' width='236' height='8' fill='#DCE8FA'/><g fill='#7F9FD3'><rect x='10' y='70' width='20' height='22'/><rect x='40' y='70' width='20' height='22'/><rect x='10' y='106' width='20' height='22'/><rect x='40' y='106' width='20' height='22'/><rect x='280' y='70' width='20' height='22'/><rect x='310' y='70' width='20' height='22'/><rect x='280' y='106' width='20' height='22'/><rect x='310' y='106' width='20' height='22'/></g></symbol>
+<symbol id='mosque' viewBox='0 0 270 250'><rect x='40' y='150' width='190' height='100' fill='#F2F6FD'/><path d='M60 150a75 75 0 0 1 150 0z' fill='#DCE8FA'/><rect x='40' y='150' width='190' height='6' fill='#fff'/><rect x='133.7' y='48' width='2.6' height='28' fill='#fff'/><path d='M133 26a10 10 0 1 0 10 16a13 13 0 0 1-10-16z' fill='#fff'/><g fill='#E6EEFB'><rect x='8' y='70' width='24' height='180'/><rect x='238' y='70' width='24' height='180'/></g><g fill='#DCE8FA'><path d='M8 70l12-40 12 40z'/><path d='M238 70l12-40 12 40z'/></g><g fill='#fff'><rect x='3' y='100' width='34' height='7'/><rect x='233' y='100' width='34' height='7'/><circle cx='20' cy='26' r='3.5'/><circle cx='250' cy='26' r='3.5'/></g><g fill='#9DB9E6'><path d='M58 250v-48a15 15 0 0 1 30 0v48z'/><path d='M120 250v-60a15 15 0 0 1 30 0v60z'/><path d='M182 250v-48a15 15 0 0 1 30 0v48z'/></g></symbol>
+<symbol id='lib' viewBox='0 0 340 150'><rect width='340' height='150' fill='#DCE8FA'/><rect x='20' y='10' width='140' height='130' fill='#0B2A5B'/><g fill='url(#bk)'><rect x='26' y='16' width='128' height='30'/><rect x='26' y='52' width='128' height='30'/><rect x='26' y='88' width='128' height='30'/></g><rect x='180' y='20' width='60' height='60' rx='30' fill='#F2F6FD'/><rect x='190' y='95' width='130' height='8' fill='#fff'/><rect x='200' y='103' width='6' height='37' fill='#fff'/><rect x='304' y='103' width='6' height='37' fill='#fff'/><rect x='215' y='82' width='30' height='13' fill='#1E4FA3'/><rect x='220' y='72' width='26' height='10' fill='#0B2A5B'/><rect x='270' y='86' width='32' height='9' fill='#8DB4F5'/></symbol>
+<symbol id='park' viewBox='0 0 340 150'><rect y='110' width='340' height='40' fill='#CFE0F8'/><path d='M130 150l30-40h20l30 40z' fill='#fff'/><g fill='#5B7FB5'><rect x='56' y='70' width='8' height='46'/><rect x='262' y='60' width='8' height='56'/></g><g fill='#3E8E9A'><circle cx='60' cy='58' r='30'/><circle cx='266' cy='46' r='36'/><circle cx='162' cy='86' r='18' opacity='.8'/></g><rect x='205' y='102' width='50' height='6' fill='#0B2A5B'/><rect x='209' y='108' width='4' height='10' fill='#0B2A5B'/><rect x='247' y='108' width='4' height='10' fill='#0B2A5B'/></symbol>
+<symbol id='pm1' viewBox='0 0 64 64'><path d='M6 64c1-13 11-19 26-19s25 6 26 19z' fill='#0B2A5B'/><path d='M27 44h10l-5 9z' fill='#fff'/><rect x='28' y='36' width='8' height='10' fill='#D9A77E'/><circle cx='32' cy='27' r='11' fill='#E8B98F'/><path d='M21 24c0-6 4-10 11-10s11 4 11 10z' fill='#17181C'/></symbol>
+<symbol id='pm2' viewBox='0 0 64 64'><path d='M6 64c1-13 11-19 26-19s25 6 26 19z' fill='#DCE8FA'/><rect x='28' y='36' width='8' height='10' fill='#C99673'/><circle cx='32' cy='27' r='11' fill='#D9A77E'/><path d='M20 26c-1-9 5-14 12-14s13 5 12 14c-2-5-6-7-12-7s-10 2-12 7z' fill='#3A2A20'/><g fill='none' stroke='#17181C' stroke-width='1.4'><circle cx='27.5' cy='28' r='3.6'/><circle cx='36.5' cy='28' r='3.6'/><path d='M31 28h2'/></g><path d='M30 46l2 8 2-8z' fill='#1E4FA3'/></symbol>
+<symbol id='pf' viewBox='0 0 64 64'><path d='M32 9c-10 0-16 7-16 17 0 7 2 11 4 14-8 3-13 9-14 24h52c-1-15-6-21-14-24 2-3 4-7 4-14 0-10-6-17-16-17z' fill='currentColor'/><ellipse cx='32' cy='28' rx='9' ry='11' fill='#E8B98F'/></symbol></defs></svg>
+
+<header class="hero">
+  <svg class='scene' viewBox='0 0 1000 460' preserveAspectRatio='xMaxYMax slice' aria-hidden='true'><defs><linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#0B2A5B'/><stop offset='1' stop-color='#2F6BC4'/></linearGradient><linearGradient id='fade' x1='0' y1='0' x2='1' y2='0'><stop offset='.25' stop-color='#0B2A5B' stop-opacity='.92'/><stop offset='.75' stop-color='#0B2A5B' stop-opacity='0'/></linearGradient></defs><rect width='1000' height='460' fill='url(#sky)'/><g fill='#fff' opacity='.7'><circle cx='440' cy='50' r='1.5'/><circle cx='520' cy='110' r='1.2'/><circle cx='640' cy='40' r='1.6'/><circle cx='760' cy='90' r='1.3'/><circle cx='900' cy='45' r='1.5'/><circle cx='960' cy='120' r='1.2'/></g><use href='#uni' x='350' y='241' width='360' height='159'/><use href='#mosque' x='725' y='160' width='260' height='241'/><rect y='400' width='1000' height='60' fill='#0A2552'/><rect width='1000' height='460' fill='url(#fade)'/></svg>
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#beranda"><svg class='logo' aria-hidden='true'><use href='#logo'/></svg>Muhammad Syaamil Arief</a>
+      <nav aria-label="Menu utama">
+        <a href="#tentang">Tentang</a><a href="#fakultas">Fakultas</a><a href="#galeri">Galeri</a><a href="#dosen">Dosen</a>
+        <a href="#pmb">Penerimaan</a><a href="#fasilitas">Fasilitas</a><a href="#berita">Berita</a><a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+    <h1 id="beranda">Universitas Muhammad Syaamil Arief</h1>
+    <p>Tempat belajar yang menumbuhkan ilmu, integritas, dan karya untuk masyarakat.</p>
+    <a class="btn" href="#pmb">Daftar mahasiswa baru</a><a class="btn ghost" href="#fakultas">Lihat fakultas</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="tentang">
+    <h2>Tentang universitas</h2>
+    <p class="lead">Universitas Muhammad Syaamil Arief adalah perguruan tinggi yang mengutamakan mutu akademik dan karakter. Kami mendampingi mahasiswa dari ruang kuliah sampai dunia kerja lewat pengajaran yang dekat, riset yang bermanfaat, dan pengabdian kepada masyarakat.</p>
+    <div class="two">
+      <div>
+        <h3>Visi</h3>
+        <p>Menjadi universitas unggul dan berkarakter yang melahirkan lulusan berilmu, berintegritas, dan berdaya saing.</p>
+      </div>
+      <div>
+        <h3>Misi</h3>
+        <ul>
+          <li>Menyelenggarakan pendidikan yang bermutu dan relevan.</li>
+          <li>Mengembangkan riset yang bermanfaat bagi masyarakat.</li>
+          <li>Menguatkan pengabdian dan kemitraan dengan dunia usaha.</li>
+          <li>Membangun budaya kampus yang jujur dan inklusif.</li>
+        </ul>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>Berdiri</dt><dd>2005</dd></div>
+      <div><dt>Fakultas</dt><dd>5</dd></div>
+      <div><dt>Program studi</dt><dd>14</dd></div>
+      <div><dt>Dosen tetap</dt><dd>180</dd></div>
+      <div><dt>Mahasiswa aktif</dt><dd>4.200</dd></div>
+      <div><dt>Akreditasi institusi</dt><dd>[isi peringkat]</dd></div>
+    </dl>
+  </section>
+
+  <section id="fakultas">
+    <h2>Fakultas dan program studi</h2>
+    <p class="lead" style="margin-bottom:26px">Pilih fakultas untuk melihat program studinya.</p>
+    <details>
+      <summary>Fakultas Teknik <small>4 program studi</small></summary>
+      <div>Dekan: [isi nama dekan]
+        <ul><li>Teknik Sipil</li><li>Teknik Mesin</li><li>Teknik Elektro</li><li>Arsitektur</li></ul></div>
+    </details>
+    <details>
+      <summary>Fakultas Ilmu Komputer <small>3 program studi</small></summary>
+      <div>Dekan: [isi nama dekan]
+        <ul><li>Informatika</li><li>Sistem Informasi</li><li>Sains Data</li></ul></div>
+    </details>
+    <details>
+      <summary>Fakultas Ekonomi dan Bisnis <small>3 program studi</small></summary>
+      <div>Dekan: [isi nama dekan]
+        <ul><li>Manajemen</li><li>Akuntansi</li><li>Ekonomi Pembangunan</li></ul></div>
+    </details>
+    <details>
+      <summary>Fakultas Hukum <small>1 program studi</small></summary>
+      <div>Dekan: [isi nama dekan]
+        <ul><li>Ilmu Hukum</li></ul></div>
+    </details>
+    <details>
+      <summary>Fakultas Keguruan dan Ilmu Pendidikan <small>3 program studi</small></summary>
+      <div>Dekan: [isi nama dekan]
+        <ul><li>Pendidikan Guru Sekolah Dasar</li><li>Pendidikan Bahasa Inggris</li><li>Pendidikan Matematika</li></ul></div>
+    </details>
+  </section>
+
+  <section id="galeri">
+    <h2>Galeri kampus</h2>
+    <p class="lead">Suasana gedung, masjid, dan ruang belajar di kampus kami.</p>
+    <div class='gal'>
+      <figure><svg viewBox='0 0 340 190' role='img' aria-label='Ilustrasi gedung rektorat'><rect width='340' height='190' fill='url(#sky2)'/><use href='#uni' y='40' width='340' height='150'/></svg><figcaption>Gedung rektorat<span>Pusat administrasi dan layanan akademik</span></figcaption></figure>
+      <figure><svg viewBox='0 0 340 190' role='img' aria-label='Ilustrasi masjid kampus'><rect width='340' height='190' fill='url(#sky2)'/><use href='#mosque' x='68' width='205' height='190'/></svg><figcaption>Masjid kampus<span>Tempat ibadah dan kajian mahasiswa</span></figcaption></figure>
+      <figure><svg viewBox='0 0 340 190' role='img' aria-label='Ilustrasi perpustakaan'><rect width='340' height='190' fill='#E6EEFB'/><use href='#lib' y='20' width='340' height='150'/></svg><figcaption>Perpustakaan<span>Ruang baca dengan koleksi cetak dan digital</span></figcaption></figure>
+      <figure><svg viewBox='0 0 340 190' role='img' aria-label='Ilustrasi taman kampus'><rect width='340' height='190' fill='url(#sky2)'/><use href='#park' y='40' width='340' height='150'/></svg><figcaption>Taman kampus<span>Area belajar terbuka dan tempat berdiskusi</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="dosen">
+    <h2>Dosen</h2>
+    <p class="lead">Pengajar kami aktif meneliti dan membimbing mahasiswa secara langsung.</p>
+    <ul class="people">
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pm2'/></svg><div><b>Prof. Dr. Ir. Ahmad Fauzi, M.T.</b><span>Fakultas Teknik</span><span>Struktur dan material</span></div></li>
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pf' color='#0B2A5B'/></svg><div><b>Dr. Dewi Anggraini, S.T., M.Sc.</b><span>Fakultas Teknik</span><span>Energi terbarukan</span></div></li>
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pf' color='#6F9BE6'/></svg><div><b>Dr. Siti Nurhaliza, S.Kom., M.Kom.</b><span>Fakultas Ilmu Komputer</span><span>Kecerdasan buatan</span></div></li>
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pm1'/></svg><div><b>Dr. Muhammad Ridwan, M.Kom.</b><span>Fakultas Ilmu Komputer</span><span>Keamanan siber</span></div></li>
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pm2'/></svg><div><b>Dr. Budi Santoso, S.E., M.M.</b><span>Fakultas Ekonomi dan Bisnis</span><span>Manajemen strategis</span></div></li>
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pf' color='#3E74D6'/></svg><div><b>Dr. Laila Kusuma, S.E., M.Si.</b><span>Fakultas Ekonomi dan Bisnis</span><span>Keuangan dan perbankan</span></div></li>
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pf' color='#0B2A5B'/></svg><div><b>Prof. Dr. Rahmawati, S.H., M.H.</b><span>Fakultas Hukum</span><span>Hukum perdata</span></div></li>
+      <li><svg class='av' viewBox='0 0 64 64' aria-hidden='true'><use href='#pm1'/></svg><div><b>Dr. Hendra Wijaya, M.Pd.</b><span>Fakultas Keguruan dan Ilmu Pendidikan</span><span>Teknologi pembelajaran</span></div></li>
+    </ul>
+  </section>
+
+  <section id="pmb">
+    <h2>Penerimaan mahasiswa baru</h2>
+    <p class="lead">Tersedia tiga jalur masuk: jalur prestasi berdasarkan nilai rapor atau capaian, jalur tes tulis, dan jalur beasiswa untuk calon mahasiswa berprestasi dan kurang mampu.</p>
+    <ol class="steps">
+      <li><b>Buat akun dan isi formulir.</b> Gunakan email aktif yang Anda pakai sehari-hari.</li>
+      <li><b>Unggah berkas.</b> Siapkan ijazah atau surat keterangan lulus, rapor, dan pas foto.</li>
+      <li><b>Ikuti tes seleksi.</b> Jadwal tes dikirim lewat email dan akun pendaftaran.</li>
+      <li><b>Lihat pengumuman.</b> Hasil seleksi tampil di akun pendaftaran.</li>
+      <li><b>Daftar ulang.</b> Lunasi biaya awal dan lengkapi data akademik.</li>
+    </ol>
+    <p style="margin-top:22px"><a class="btn" href="#kontak">Tanya panitia penerimaan</a></p>
+  </section>
+
+  <section id="fasilitas">
+    <h2>Fasilitas kampus</h2>
+    <ul class="rows">
+      <li><b>Perpustakaan</b><span>Koleksi buku cetak, jurnal digital, dan ruang baca yang tenang.</span></li>
+      <li><b>Laboratorium</b><span>Laboratorium teknik, komputer, bahasa, dan pembelajaran mikro.</span></li>
+      <li><b>Ruang ibadah</b><span>Masjid kampus dan musala di setiap gedung fakultas.</span></li>
+      <li><b>Pusat olahraga</b><span>Lapangan futsal, bulu tangkis, dan ruang kebugaran.</span></li>
+      <li><b>Wi-Fi dan ruang belajar</b><span>Jaringan nirkabel di seluruh area kampus dan ruang diskusi terbuka.</span></li>
+      <li><b>Layanan karier</b><span>Konsultasi karier, pelatihan CV, dan bursa kerja tahunan.</span></li>
+    </ul>
+  </section>
+
+  <section id="berita">
+    <h2>Berita dan agenda</h2>
+    <ul class="rows">
+      <li><b>Januari 2027</b><span>Pendaftaran mahasiswa baru gelombang pertama dibuka.</span></li>
+      <li><b>Februari 2027</b><span>Seminar nasional lintas fakultas bersama mitra industri.</span></li>
+      <li><b>Maret 2027</b><span>Wisuda periode pertama tahun akademik berjalan.</span></li>
+    </ul>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <div class="contact">
+      <div><h3>Alamat</h3><p>[isi alamat kampus]</p></div>
+      <div><h3>Telepon dan email</h3><p>[isi nomor telepon]<br>[isi alamat email]</p></div>
+      <div><h3>Jam layanan</h3><p>Senin sampai Jumat, 08.00 sampai 16.00<br>Sabtu, 08.00 sampai 12.00</p></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Universitas Muhammad Syaamil Arief. Seluruh hak cipta dilindungi.</footer>
+</main>
+
+</body>
+</html>
